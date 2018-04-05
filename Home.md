@@ -15,7 +15,7 @@
 2. After install type: `composer dump-autoload --optimize`  
 
 ### Usage:  
-#### Get Country by name(e.g Philippines)
+**Get Country by name(e.g Philippines)**
 ```php
 <?php
 use Crazymeeks\Country;
