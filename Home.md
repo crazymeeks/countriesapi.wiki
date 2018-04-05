@@ -15,12 +15,13 @@
 2. After install type: `composer dump-autoload --optimize`  
 
 ### Usage:  
-1. Get Country by name(e.g Philippines)
+`Get Country by name(e.g Philippines)`
 ```php
 <?php
 use Crazymeeks\Country;
 
 $country = new Country;
 
-$list_of_countries = $country->name('philippines')->get();
+$list_of_countries = $country->name('philippines')
+                             ->get();
 ```
