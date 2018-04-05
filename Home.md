@@ -25,3 +25,24 @@ $country = new Country;
 $list_of_countries = $country->name('philippines')
                              ->get();
 ```
+**Get Country by code(e.g ph)**
+```php
+<?php
+use Crazymeeks\Country;
+
+$country = new Country;
+
+$list_of_countries = $country->code('ph')
+                             ->get();
+
+// another way
+$codes = array(
+        'col', // columbia
+	'no', // norway
+	'ee', // estonia
+);
+
+$list_of_countries = $country->code($codes)
+                             ->get();
+```
+**Get Country by region**(e.g Africa, Americas, Asia, Europe, Oceania)  
